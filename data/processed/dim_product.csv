@@ -1,0 +1,26 @@
+product_key,sku_code,product_name,category,brand,pack_size,business_unit
+1,HC-BLE-011,Thick Bleach 1L,Surface Care,Purely,1L,Home Care
+2,HC-CAP-004,Laundry Capsules 30ct,Laundry,Brightwash,30ct,Home Care
+3,HC-DSH-006,Dishwashing Liquid 500ml,Dishwash,Gleam,500ml,Home Care
+4,HC-DSH-007,Dishwashing Liquid 1L,Dishwash,Gleam,1L,Home Care
+5,HC-DWT-008,Dishwasher Tablets 40ct,Dishwash,Gleam,40ct,Home Care
+6,HC-GLS-013,Glass Cleaner 500ml,Surface Care,Purely,500ml,Home Care
+7,HC-LDT-001,Liquid Laundry Detergent 2L,Laundry,Brightwash,2L,Home Care
+8,HC-LDT-002,Liquid Laundry Detergent 4L,Laundry,Brightwash,4L,Home Care
+9,HC-PWD-003,Powder Detergent 3kg,Laundry,Brightwash,3kg,Home Care
+10,HC-SOF-005,Fabric Softener 1.5L,Laundry,SoftNest,1.5L,Home Care
+11,HC-SUR-009,Multi-Surface Spray 750ml,Surface Care,Purely,750ml,Home Care
+12,HC-SUR-010,Kitchen Degreaser 500ml,Surface Care,Purely,500ml,Home Care
+13,HC-TLT-012,Toilet Cleaner Gel 750ml,Surface Care,Purely,750ml,Home Care
+14,PC-BAR-019,Moisturising Bar Soap 100g,Body Care,Aquella,100g,Personal Care
+15,PC-CND-016,Smooth Conditioner 200ml,Hair Care,Verda,200ml,Personal Care
+16,PC-DEO-021,Roll-On Deodorant 50ml,Deodorants,Fresca,50ml,Personal Care
+17,PC-DEO-022,Aerosol Deodorant 150ml,Deodorants,Fresca,150ml,Personal Care
+18,PC-HWS-020,Liquid Hand Wash 300ml,Body Care,Aquella,300ml,Personal Care
+19,PC-MWS-025,Mouthwash 500ml,Oral Care,Dentiq,500ml,Personal Care
+20,PC-SHG-017,Shower Gel Citrus 250ml,Body Care,Aquella,250ml,Personal Care
+21,PC-SHG-018,Shower Gel Sensitive 500ml,Body Care,Aquella,500ml,Personal Care
+22,PC-SHM-014,Anti-Dandruff Shampoo 400ml,Hair Care,Verda,400ml,Personal Care
+23,PC-SHM-015,Repair Shampoo 250ml,Hair Care,Verda,250ml,Personal Care
+24,PC-TPS-023,Whitening Toothpaste 75ml,Oral Care,Dentiq,75ml,Personal Care
+25,PC-TPS-024,Sensitive Toothpaste 100ml,Oral Care,Dentiq,100ml,Personal Care

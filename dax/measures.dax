@@ -1,0 +1,44 @@
+// Home table: fact_production
+// Mark dim_date as the date table on dim_date[date] before using time intelligence.
+
+Total Units Produced =
+SUM ( fact_production[units_produced] )
+
+
+Total Units Planned =
+SUM ( fact_production[units_planned] )
+
+
+Defect Rate % =
+DIVIDE (
+    SUM ( fact_production[units_defective] ),
+    [Total Units Produced]
+)
+
+
+On-Time Dispatch % =
+DIVIDE (
+    SUM ( fact_production[on_time_dispatch] ),
+    COUNTROWS ( fact_production )
+)
+
+
+Production Output MoM % =
+VAR CurrentMonth = [Total Units Produced]
+VAR PriorMonth =
+    CALCULATE (
+        [Total Units Produced],
+        DATEADD ( dim_date[date], -1, MONTH )
+    )
+RETURN
+    IF (
+        NOT ISBLANK ( PriorMonth ),
+        DIVIDE ( CurrentMonth - PriorMonth, PriorMonth )
+    )
+
+
+Target Attainment % =
+DIVIDE (
+    [Total Units Produced],
+    [Total Units Planned]
+)

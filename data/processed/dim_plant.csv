@@ -1,0 +1,5 @@
+plant_key,plant_code,plant_name,country,region,daily_capacity_units
+1,CZ-PRG,Prague,Czech Republic,Central Europe,100000
+2,HU-BUD,Budapest,Hungary,Central Europe,78000
+3,PL-LDZ,Lodz,Poland,Central Europe,75000
+4,PL-WAW,Warsaw,Poland,Central Europe,120000
